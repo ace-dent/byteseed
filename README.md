@@ -14,6 +14,7 @@ byteseed
 ├── gif
 │   └── imageworsener_gif (MIT)
 ├── gzip
+│   └── canterbury_gz (Permissive)
 ├── jpeg
 │   └── imageworsener_jpg (MIT)
 ├── png
@@ -27,6 +28,7 @@ byteseed
 ├── wav
 │   └── cpython_wav (Permissive)
 └── zip
+    ├── canterbury_zip (Permissive)
     ├── cpython_zip (Permissive)
     └── oldunzip_zip (MIT)
 ```
